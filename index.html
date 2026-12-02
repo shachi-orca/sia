@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIA</title>
+<meta name="description" content="SIAは、個人のPCで動くパーソナルAIアシスタントです。">
+<style>
+  :root { --bg: #fbf8f5; --text: #2b2521; --muted: #6f625a; --accent: #c8643f; --line: #e6dcd4; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #181210; --text: #ede6e1; --muted: #a8988e; --accent: #f2a488; --line: #3a2e29; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.8 system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: 0.04em; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  p, li { color: var(--text); }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SIA</h1>
+  <p class="lead">個人のPCで動くパーソナルAIアシスタント</p>
+
+  <p>SIA(シア)は、開発者が自分のパソコンで使うために作っている個人用のAIアシスタントです。
+  一般向けの配布や販売はしていません。会話にはPC内で動くローカルのAI(Ollama)を使い、
+  クラウドのAIサービスには会話を送りません。</p>
+
+  <h2>できること</h2>
+  <ul>
+    <li>音声やチャットでの会話、手のジェスチャーによるPC操作</li>
+    <li>タイマー・リマインダー・メモ・ファイル検索などの身の回りの手伝い</li>
+    <li>Googleカレンダーの予定の確認と、確認を取ったうえでの予定の登録</li>
+    <li>Gmailの未読メール・重要メールの件名と差出人の読み上げ、メールの下書き作成(送信はしません)</li>
+  </ul>
+
+  <h2>Googleアカウントのデータについて</h2>
+  <p>Googleカレンダーと Gmail へのアクセスは、上の機能のためだけに使います。
+  データは利用者本人のPCの中だけで扱い、開発者のサーバーへ送ったり、第三者に販売・提供したりはしません。
+  詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+  <footer>
+    <p><a href="privacy.html">プライバシーポリシー</a> ・ お問い合わせ: <a href="https://github.com/shachi-orca/sia/issues">GitHubのIssue</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIA プライバシーポリシー</title>
+<meta name="description" content="SIA(個人用AIアシスタント)のプライバシーポリシー">
+<style>
+  :root { --bg: #fbf8f5; --text: #2b2521; --muted: #6f625a; --accent: #c8643f; --line: #e6dcd4; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #181210; --text: #ede6e1; --muted: #a8988e; --accent: #f2a488; --line: #3a2e29; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.8 system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>プライバシーポリシー</h1>
+  <p class="lead">SIA(個人用AIアシスタント) ・ 最終更新日: 2026年12月2日</p>
+
+  <p>SIAは、開発者が自分のパソコンで使うために作っている個人用のアプリです。一般向けの配布や販売はしていません。
+  このページでは、SIAが扱うデータと、その扱い方を説明します。</p>
+
+  <h2>1. 利用するGoogleのデータ</h2>
+  <p>利用者が許可した場合に限り、次の権限でGoogleのデータを利用します。</p>
+  <ul>
+    <li>Googleカレンダー: 予定の閲覧と、利用者が音声で確認したうえでの予定の登録</li>
+    <li>Gmail: 未読メール・重要メールの件名と差出人の閲覧(本文は読みません)</li>
+    <li>Gmail: メールの下書きの作成(メールの送信はしません)</li>
+  </ul>
+
+  <h2>2. 使い道</h2>
+  <p>上のデータは、利用者本人に予定やメールの状況を知らせる、予定を登録する、下書きを作るといった、
+  利用者が画面や音声で求めた機能を提供するためだけに使います。広告、利用者の分析、AIモデルの学習には使いません。</p>
+
+  <h2>3. 保存場所と処理の場所</h2>
+  <ul>
+    <li>Googleの認証情報(アクセストークン)は、利用者本人のPCの中にだけ保存します。</li>
+    <li>予定やメールの件名を要約するAIは、利用者本人のPCで動くローカルのAI(Ollama)です。クラウドのAIサービスには送りません。</li>
+    <li>開発者が管理するサーバーはありません。データが開発者に届くことはありません。</li>
+  </ul>
+
+  <h2>4. 第三者への提供</h2>
+  <p>Googleのデータを第三者に販売・提供・共有することはありません。
+  ただし、利用者が依頼した機能のために、短い地名や検索語を、天気予報(Open-Meteo)、地名検索(OpenStreetMap Nominatim)、
+  百科事典(Wikipedia)の公開APIへ送ることがあります。この場合も、メールの本文や予定の一覧をまとめて送ることはありません。</p>
+
+  <h2>5. Google API サービスのユーザーデータに関するポリシー</h2>
+  <p>SIAがGoogle APIから受け取った情報の利用と、他のアプリへの転送は、
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>
+  (Limited Use の要件を含む)に従います。</p>
+
+  <h2>6. データの削除とアクセスの取り消し</h2>
+  <p>利用者は、<a href="https://myaccount.google.com/permissions">Googleアカウントの「サードパーティ製のアプリとサービス」</a>から、
+  いつでもSIAへのアクセスを取り消せます。PCに保存された認証情報は、SIAのフォルダにあるファイル(google_token.json)を削除すると消えます。</p>
+
+  <h2>7. このポリシーの変更</h2>
+  <p>内容を変更する場合は、このページを更新し、上の最終更新日を改めます。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <p><a href="https://github.com/shachi-orca/sia/issues">GitHubのIssue</a>からお問い合わせください。</p>
+
+  <footer><p><a href="./">SIAのトップへ</a></p></footer>
+</main>
+</body>
+</html>
